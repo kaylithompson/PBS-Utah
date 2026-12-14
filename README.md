@@ -11,7 +11,7 @@ This project aims to provide a method of identifying new major donors for the co
 
 My group experimented with a variety of models to try to predict probability of a constituent becoming a new major donor in the next year, as well as k-means clustering to understand characteristics of different segments of the constituents.
 
-We ended up using 2 XGBoost models - 1 that predicted the probability of someone becoming a new major donor, and 1 that calculated their expect donation amount if they were to hit the major donor threshold. 
+We ended up using 2 XGBoost models - 1 that predicted the probability of someone becoming a new major donor, and 1 that calculated their expected donation amount if they were to hit the major donor threshold. 
 
 The final output of the model is a csv file that includes the top constituents identified as potential major donors for the next year. It is sorted by their expected giving amount (probability of becoming a major donor multiplied by their expected giving amount if they were to become a major donor). It also includes their engagement profile and a recommended reach out strategy based on their cluster.
 
@@ -39,4 +39,4 @@ Given this project was conducted with synthetic data, we cannot estimate a dolla
 
 ## Difficulties Encountered
 
-A major difficulty with this project was that we were only provided access to synthetic data. While we were still able to run analysis on this data, we had to be very careful in framing how we presented our findings to the business sponsors. We were not able to safely apply our findings on the data to the actual PBS Utah donors so needed to focus more on communicating our method and recommended next steps to PBS Utah rather than identifying true insights in trends in their data or a path to achieve ***x*** amount of new major donors.
+A major difficulty with this project was that we were only provided access to synthetic data. While we were still able to run analysis on this data, we had to be very careful in framing how we presented our findings to the business sponsors. We were not able to safely apply our findings on the data to the actual PBS Utah donors. Instead, we needed to focus more on communicating our method and recommended next steps to PBS Utah rather than identifying true insights/trends in their data or estimating that they could obtain ***x*** amount of new major donors based on our model.
